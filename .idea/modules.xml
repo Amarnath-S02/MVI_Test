@@ -2,6 +2,14 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/CustomExceptionHandling/CustomExceptionHandling.iml" filepath="$PROJECT_DIR$/CustomExceptionHandling/CustomExceptionHandling.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JDBC/JDBC.iml" filepath="$PROJECT_DIR$/JDBC/JDBC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OOPs/OOPs.iml" filepath="$PROJECT_DIR$/OOPs/OOPs.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Serialization/Serialization.iml" filepath="$PROJECT_DIR$/Serialization/Serialization.iml" />
+      <module fileurl="file://$PROJECT_DIR$/String/String.iml" filepath="$PROJECT_DIR$/String/String.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Test-2/Test-2.iml" filepath="$PROJECT_DIR$/Test-2/Test-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Test-3/Test-3.iml" filepath="$PROJECT_DIR$/Test-3/Test-3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Test-4/Test-4.iml" filepath="$PROJECT_DIR$/Test-4/Test-4.iml" />
       <module fileurl="file://$PROJECT_DIR$/Test_MVI.iml" filepath="$PROJECT_DIR$/Test_MVI.iml" />
     </modules>
   </component>

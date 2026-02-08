@@ -1,0 +1,4 @@
+itemCategory totalCost
+Music 15700
+Electronics 7000
+Mobile 25700

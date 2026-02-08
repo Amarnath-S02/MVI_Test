@@ -1,0 +1,4 @@
+ItemCategory ,  totalsCost
+Music ,15700
+Electronis ,7000
+Mobile ,25700

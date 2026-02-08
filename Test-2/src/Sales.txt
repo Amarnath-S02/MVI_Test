@@ -1,0 +1,8 @@
+101, Guitar, Music, 5500
+102, Headphones, Electronics, 2500
+103, Smartphone, Mobile, 18000
+104, Keyboard, Music, 3000
+105, Bluetooth Speaker, Electronics, 4500
+106, Power Bank, Mobile, 1200
+107, Violin, Music, 7200
+108, Smart Watch, Mobile, 6500
